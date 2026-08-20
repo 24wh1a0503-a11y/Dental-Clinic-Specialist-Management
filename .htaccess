@@ -1,0 +1,34 @@
+RewriteEngine on
+
+#RewriteRule ^(.*)$ index.php [QSA,L]
+RewriteRule ^users users.php [NC,L]
+RewriteRule ^clinics clinics.php [NC,L]
+RewriteRule ^dashboard dashboard.php [NC,L]
+RewriteRule ^index index.php [NC,L]
+RewriteRule ^roles roles.php [NC,L]
+RewriteRule ^expenditure expenditure.php [NC,L]
+RewriteRule ^revenueGeneration revenueGeneration.php [NC,L]
+RewriteRule ^expenditure expenditure.php [NC,L]
+RewriteRule ^patientTrends patientTrends.php [NC,L]
+RewriteRule ^employees employees.php [NC,L]
+RewriteRule ^deposits deposits.php [NC,L]
+RewriteRule ^upirecords upirecords.php [NC,L]
+RewriteRule ^admin_upirecords admin_upirecords.php [NC,L]
+RewriteRule ^admin_deposits admin_deposits.php [NC,L]
+RewriteRule ^admin_patientTrends admin_patientTrends.php [NC,L]
+RewriteRule ^admin_revenueGeneration admin_revenueGeneration.php [NC,L]
+RewriteRule ^admin_expenditure admin_expenditure.php [NC,L]
+RewriteRule ^service_requests serviceRequests.php [NC,L]
+RewriteRule ^reports reports.php [NC,L]
+
+
+#RewriteRule ^registry registry.php [NC,L]
+#RewriteRule ^regView viewRegistry.php [NC,L]
+#RewriteRule ^otward outward.php [NC,L]
+#php_value upload_max_filesize 50M
+#php_value post_max_size 50M
+#php_value max_input_time 300
+#php_value max_execution_time 300
+#php_flag display_errors 1
+
+
